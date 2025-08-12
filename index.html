@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Number Conversion Service</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Number Conversion Service</h1>
+
+    <form id="conversionForm">
+      <label for="number_input">Enter Number:</label>
+      <input type="number" id="number_input" min="0" step="any" autocomplete="off" required />
+
+      <div class="radios">
+        <label>
+          <input type="radio" name="conversionType" value="NumberToWords" checked />
+          Convert to Words
+        </label>
+        <label>
+          <input type="radio" name="conversionType" value="NumberToDollars" />
+          Convert to Currency Words
+        </label>
+      </div>
+
+      <button type="submit">Convert</button>
+    </form>
+
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <span>Converting...</span>
+    </div>
+
+    <div class="error" id="error"></div>
+    <div class="result" id="conversion_result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
